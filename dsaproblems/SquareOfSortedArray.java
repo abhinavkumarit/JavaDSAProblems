@@ -8,8 +8,8 @@ import java.util.*;
 public class SquareOfSortedArray {
     public static void main(String[] args) {
         int[] nums = {-4, -1, 0, 3, 10};
-        List<Integer>Result=sortedSquares(nums); 
-        for (Integer integer : Result) {
+        List<Integer>result=sortedSquares(nums); 
+        for (Integer integer : result) {
             System.out.print(integer + " ");
         }    
     }
